@@ -1,0 +1,98 @@
+{
+  "winner_tag": "coatnet0",
+  "model_name": "coatnet_0_rw_224.sw_in1k",
+  "onnx_file": "solar_flare_model.onnx",
+  "onnx_input_name": "images",
+  "img_size": 224,
+  "mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "class_names": [
+    "0_No_Flare",
+    "1_Very_Low",
+    "2_Moderate",
+    "3_Big",
+    "4_Destructive"
+  ],
+  "classes_info": [
+    {
+      "id": 0,
+      "label": "No Flare",
+      "noaa": "Quiet / A",
+      "flux": "< 10\u207b\u2077 W/m\u00b2",
+      "scale": "None",
+      "earth_impact": "Calm solar surface. No expected impact on Earth or satellites."
+    },
+    {
+      "id": 1,
+      "label": "Very Low",
+      "noaa": "B-Class",
+      "flux": "10\u207b\u2077 \u2013 10\u207b\u2076 W/m\u00b2",
+      "scale": "None",
+      "earth_impact": "Minor background energy release. Too weak to affect Earth systems."
+    },
+    {
+      "id": 2,
+      "label": "Moderate",
+      "noaa": "C-Class",
+      "flux": "10\u207b\u2076 \u2013 10\u207b\u2075 W/m\u00b2",
+      "scale": "None",
+      "earth_impact": "Small localized flare. Rarely causes noticeable effects on Earth."
+    },
+    {
+      "id": 3,
+      "label": "Big",
+      "noaa": "M-Class",
+      "flux": "10\u207b\u2075 \u2013 10\u207b\u2074 W/m\u00b2",
+      "scale": "R1\u2013R2",
+      "earth_impact": "Strong eruption. Can cause brief polar HF radio blackouts and minor radiation alerts."
+    },
+    {
+      "id": 4,
+      "label": "Destructive",
+      "noaa": "X-Class",
+      "flux": "\u2265 10\u207b\u2074 W/m\u00b2",
+      "scale": "R3\u2013R5",
+      "earth_impact": "Extreme storm. Can trigger wide sunlit radio blackouts, GPS errors, and satellite/grid risk."
+    }
+  ],
+  "sample_uploads": {
+    "0": {
+      "file": "sample_class0.png",
+      "year": 2017,
+      "class_name": "0_No_Flare",
+      "winner_conf": 0.8683
+    },
+    "1": {
+      "file": "sample_class1.png",
+      "year": 2017,
+      "class_name": "1_Very_Low",
+      "winner_conf": 0.7819
+    },
+    "2": {
+      "file": "sample_class2.png",
+      "year": 2015,
+      "class_name": "2_Moderate",
+      "winner_conf": 0.6309
+    },
+    "3": {
+      "file": "sample_class3.png",
+      "year": 2015,
+      "class_name": "3_Big",
+      "winner_conf": 0.8588
+    },
+    "4": {
+      "file": "sample_class4.png",
+      "year": 2015,
+      "class_name": "4_Destructive",
+      "winner_conf": 0.7693
+    }
+  }
+}
